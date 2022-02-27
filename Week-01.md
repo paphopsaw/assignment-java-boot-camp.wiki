@@ -11,11 +11,11 @@
 ## APIs
 | Method | Url                  | Description          | Sample Valid Request Body | Sample Valid Response Body | 
 | ------ | -------------------- | -------------------- | ------------------------- | -------------------------- |
-| GET    | /api/user/1 | Get user info
-| GET    | /api/user/1/orders | Get all orders from user
-| GET    | /api/user/1/order/1  | Get an order from user by id
-| POST   | /api/user/1/cart   | Add item to cart of the user  | [JSON]
-| POST   | /api/user/1/payment/credit-card | Submit payment with credit card
 | GET    | /api/products    | Get all products
 | GET    | /api/product/1  | Get product by id
 | GET    | /api/products/?search=iPhone     | Get products the names contain search word
+| GET    | /api/user/1 | Get user info
+| POST   | /api/user/1/cart   | Add item to cart of the user  | [JSON]
+| POST   | /api/user/1/payment/credit-card | Submit payment with credit card
+| GET    | /api/user/1/orders | Get all orders from user
+| GET    | /api/user/1/order/1  | Get an order from user by id
