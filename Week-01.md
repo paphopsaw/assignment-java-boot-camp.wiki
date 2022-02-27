@@ -11,9 +11,9 @@
 ## APIs
 | Method | Url                  | Description          | Sample Valid Request Body | Sample Valid Response Body | 
 | ------ | -------------------- | -------------------- | ------------------------- | -------------------------- |
-| GET    | /api/products    | Get all products
-| GET    | /api/product/1  | Get product by id
-| GET    | /api/products/?search=iPhone     | Get products the names contain search word
-| GET    | /api/user/1 | Get user info
-| POST   | /api/user/1/cart   | Add item to cart of the user  | [JSON]
-| POST   | /api/user/1/checkout | Submit payment
+| GET    | /api/products    | Get all products | |[JSON](https://github.com/paphopsaw/assignment-java-boot-camp/blob/main/apiDesign/products.json)
+| GET    | /api/product/1  | Get product by id | |[JSON](https://github.com/paphopsaw/assignment-java-boot-camp/blob/main/apiDesign/product.json)
+| GET    | /api/products/?search=iPhone     | Get products the names contain search word | |[JSON](https://github.com/paphopsaw/assignment-java-boot-camp/blob/main/apiDesign/products_iPhone.json)
+| GET    | /api/user/1 | Get user info | |[JSON](https://github.com/paphopsaw/assignment-java-boot-camp/blob/main/apiDesign/user.json)
+| POST   | /api/user/1/cart   | Add item to cart of the user  | [JSON](https://github.com/paphopsaw/assignment-java-boot-camp/blob/main/apiDesign/request/addToCart.json) |[JSON](https://github.com/paphopsaw/assignment-java-boot-camp/blob/main/apiDesign/user_addToCart.json)
+| POST   | /api/user/1/checkout | Submit payment | [JSON](https://github.com/paphopsaw/assignment-java-boot-camp/blob/main/apiDesign/request/creditCardPayment.json) |[JSON](https://github.com/paphopsaw/assignment-java-boot-camp/blob/main/apiDesign/user_checkout.json)
