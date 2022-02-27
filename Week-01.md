@@ -17,3 +17,7 @@
 | GET    | /api/user/1 | Get user info | |[JSON](https://github.com/paphopsaw/assignment-java-boot-camp/blob/main/apiDesign/user.json)
 | POST   | /api/user/1/cart   | Add item to cart of the user  | [JSON](https://github.com/paphopsaw/assignment-java-boot-camp/blob/main/apiDesign/request/addToCart.json) |[JSON](https://github.com/paphopsaw/assignment-java-boot-camp/blob/main/apiDesign/user_addToCart.json)
 | POST   | /api/user/1/checkout | Submit payment | [JSON](https://github.com/paphopsaw/assignment-java-boot-camp/blob/main/apiDesign/request/creditCardPayment.json) |[JSON](https://github.com/paphopsaw/assignment-java-boot-camp/blob/main/apiDesign/user_checkout.json)
+
+## Rough design draft
+![](https://i.ibb.co/4fhPwxV/IMG-0788.jpg)
+[Design draft](https://drive.google.com/file/d/1jO59hQ3GiYN8AmsUF6D0ixo8WrT6Cj_r/view)
