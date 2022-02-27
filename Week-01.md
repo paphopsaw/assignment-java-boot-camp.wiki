@@ -17,5 +17,3 @@
 | GET    | /api/user/1 | Get user info
 | POST   | /api/user/1/cart   | Add item to cart of the user  | [JSON]
 | POST   | /api/user/1/payment/credit-card | Submit payment with credit card
-| GET    | /api/user/1/orders | Get all orders from user
-| GET    | /api/user/1/order/1  | Get an order from user by id
