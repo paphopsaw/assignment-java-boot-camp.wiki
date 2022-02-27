@@ -16,4 +16,4 @@
 | GET    | /api/products/?search=iPhone     | Get products the names contain search word
 | GET    | /api/user/1 | Get user info
 | POST   | /api/user/1/cart   | Add item to cart of the user  | [JSON]
-| POST   | /api/user/1/payment/credit-card | Submit payment with credit card
+| POST   | /api/user/1/checkout | Submit payment
